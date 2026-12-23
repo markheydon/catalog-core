@@ -76,4 +76,4 @@ adr/            # Architectural decision records
 
 - UK English in docs and comments.
 - Do not use the em dash (Unicode U+2014) in governance, contributor, product source, and spec docs in this repo. Use spaced ASCII hyphen ` - ` in prose; use a single `-` for empty UI placeholders. Run [`scripts/verify-no-em-dash.sh`](scripts/verify-no-em-dash.sh) before large doc edits and when preparing a PR.
-- Contributor and operator guides live under [`docs/`](docs/README.md); index and Diátaxis map on that page. Author or extend docs with `.agents/skills/project-documentation/`.
+- Contributor and operator guides live under [`docs/`](docs/README.md); index and Diátaxis map on that page. Author or extend docs with `.agents/skills/project-documentation/`. Operator UI (Fluent UI Blazor) contributor routing for Cursor agents is in [`AGENTS.md`](AGENTS.md); human contributors use [solution architecture](docs/explanation/solution-architecture.md#ui-stack) and official Fluent UI Blazor documentation.

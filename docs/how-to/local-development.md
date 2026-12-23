@@ -7,7 +7,7 @@ You want to clone CatalogCore, compile the solution, and run tests before changi
 ## Prerequisites
 
 - [.NET SDK](https://dotnet.microsoft.com/download) matching [global.json](../../global.json) (currently .NET 10).
-- Optional but recommended: [Dev Container](../../.devcontainer/devcontainer.json) with Docker (Aspire CLI, Specify CLI from the `spec-kit` feature, Azure CLI, Solo Dev Vault). The Specify CLI is available in the container for a future Spec Kit re-init; repository assets (`.specify/`, `specs/`, `.cursor/skills/speckit-*`) are not checked in yet. Until then, use [GOALS.md](../../GOALS.md), [SCOPE.md](../../SCOPE.md), and [adr/](../../adr/README.md) ([AGENTS.md](../../AGENTS.md)).
+- Optional but recommended: [Dev Container](../../.devcontainer/devcontainer.json) with Docker (Aspire CLI, Specify CLI from the `spec-kit` feature, Azure CLI, Solo Dev Vault). The Specify CLI is available in the container for a future Spec Kit re-init. **Roadmaps** under `specs/**/roadmap.md` are checked in; `.specify/`, per-feature `spec.md` / `plan.md` / `tasks.md`, and `.cursor/skills/speckit-*` are not yet. Until Spec Kit is re-initialised, use [GOALS.md](../../GOALS.md), [SCOPE.md](../../SCOPE.md), [ROADMAP.md](../../ROADMAP.md), and [adr/](../../adr/README.md) ([AGENTS.md](../../AGENTS.md)).
 - For storage integration tests: Docker (AppHost emulator via `Aspire.Hosting.Testing`; see below).
 
 ## Steps

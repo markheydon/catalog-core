@@ -14,7 +14,7 @@ Planned catalogue v1 work is decomposed in [ROADMAP.md](../ROADMAP.md) and `spec
 | How-to | [Run the application locally](how-to/run-the-application.md) | Start the Aspire app and open the operator UI |
 | Explanation | [Solution architecture](explanation/solution-architecture.md) | See how projects and Azure storage fit together |
 | Explanation | [Reconciliation workflow](explanation/reconciliation-workflow.md) | Understand **retained** ingestion, matching, approval, and safety gates (not CatalogCore v1 scope) |
-| Reference | [Projects and features](reference/projects-and-features.md) | Navigate `src/`, `tests/`, and ADRs |
+| Reference | [Projects and features](reference/projects-and-features.md) | Navigate `src/`, `tests/`, ADRs, and Cursor agent tooling for Web work |
 
 ## Governance and contribution
 

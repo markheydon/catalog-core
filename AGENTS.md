@@ -23,7 +23,7 @@ UK English in documentation, comments, and user-facing text. Do not use the em d
 - .NET 10.0 (SDK pinned in `global.json`).
 - .NET Aspire 17 AppHost ([aspire.config.json](aspire.config.json)) with Azure Storage (`RunAsEmulator()` locally).
 - xUnit v3 with Microsoft.Testing.Platform; NSubstitute when mocks are required; built-in asserts only.
-- Blazor operator UI: Microsoft Fluent UI for Blazor; use [`.cursor/skills/fluentui-blazor-usage`](.cursor/skills/fluentui-blazor-usage).
+- Blazor operator UI: Microsoft Fluent UI for Blazor; use the **Fluent UI Blazor MCP** ([`.cursor/mcp.json`](.cursor/mcp.json)) and official package documentation. For install or migration, follow [`.cursor/commands/setup-fluentui-blazor.md`](.cursor/commands/setup-fluentui-blazor.md).
 
 ## Local dependencies
 
@@ -41,7 +41,7 @@ UK English in documentation, comments, and user-facing text. Do not use the em d
 | Project skills | [`.agents/skills/`](.agents/skills/) (authored in git) |
 | .NET plugin bundles | `dotnet`, `dotnet-blazor`, `dotnet-test`, `dotnet-data`, `dotnet-nuget` |
 | Aspire workflow bundle | `aspire-skills/aspire` |
-| Fluent UI | `.cursor/skills/fluentui-blazor-usage/` |
+| Fluent UI Blazor | MCP `fluent-ui-blazor` in [`.cursor/mcp.json`](.cursor/mcp.json); [`.cursor/commands/setup-fluentui-blazor.md`](.cursor/commands/setup-fluentui-blazor.md) |
 | `dotnet-inspect` companion | Vendored [`.agents/skills/dotnet-inspect/`](.agents/skills/dotnet-inspect/) ([richlander/dotnet-inspect](https://github.com/richlander/dotnet-inspect)) |
 
 ### Project skills
@@ -53,7 +53,6 @@ UK English in documentation, comments, and user-facing text. Do not use the em d
 | `code-review` | PR or branch review before merge (see `.cursor/commands/loop-code-review.md`) |
 | `implementation-guardrails` | Non-trivial implementation, refactors, analyzer/build fixes, new abstractions |
 | `dotnet-inspect` | Evidence-first .NET package and API investigation |
-| `fluentui-blazor-usage` | Fluent UI Blazor components, theming, grids, forms |
 
 ### Precedence (repository guidance wins)
 
@@ -79,6 +78,8 @@ UK English in documentation, comments, and user-facing text. Do not use the em d
 | `convert-to-cpm` | Central package management changes |
 | `optimizing-ef-core-queries` | EF performance review |
 | `aspire`, `aspire-init`, `aspireify`, `aspire-orchestration`, `aspire-monitoring`, `aspire-deployment`, `aspire-project-v2-migration` | AppHost wiring, CLI lifecycle, logs, deploy |
+| Fluent UI Blazor MCP (`fluent-ui-blazor`) | Operator UI components, theming, grids, forms, migration notes (prefer over guessing APIs) |
+| `author-component`, `collect-user-input`, `fetch-and-send-data` (`dotnet-blazor`) | General Blazor patterns in `CatalogCore.Web` when Fluent UI is not the question |
 
 ## Aspire and dependencies
 
@@ -121,6 +122,7 @@ Typical flow once Spec Kit is active:
 | [do-implement.md](.cursor/commands/do-implement.md) | Implement `tasks.md` with branch, build/test, and PR conventions |
 | [do-converge-after-implement.md](.cursor/commands/do-converge-after-implement.md) | Optional post-implementation gap pass |
 | [loop-code-review.md](.cursor/commands/loop-code-review.md) | Looped merge-readiness review |
+| [setup-fluentui-blazor.md](.cursor/commands/setup-fluentui-blazor.md) | Install or migrate projects to Fluent UI Blazor; optional MCP setup |
 
 ## Task Routing
 

@@ -43,7 +43,9 @@ Consume storage only through DI-registered clients from Aspire integration packa
 
 ## UI stack
 
-Operator pages use **Microsoft Fluent UI for Blazor** (v5). Patterns and component usage are documented in [`.cursor/skills/fluentui-blazor-usage/`](../../.cursor/skills/fluentui-blazor-usage/).
+Operator pages use **Microsoft Fluent UI for Blazor** (pinned at 5.1.0 in [Directory.Packages.props](../../Directory.Packages.props)). `CatalogCore.Web` calls the HTTP API only; it does not reference Azure storage SDKs.
+
+Contributors changing the operator UI should prefer the official [Fluent UI Blazor](https://github.com/microsoft/fluentui-blazor) documentation. In Cursor, the **Fluent UI Blazor MCP** (`fluent-ui-blazor` in [`.cursor/mcp.json`](../../.cursor/mcp.json)) and [setup command](../../.cursor/commands/setup-fluentui-blazor.md) support component lookup and upgrades; routing for agents is in [AGENTS.md](../../AGENTS.md).
 
 ## Architectural decisions
 
