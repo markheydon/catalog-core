@@ -28,6 +28,8 @@ Scope detail: [SCOPE.md](SCOPE.md). Product goals: [GOALS.md](GOALS.md). Planned
 | --- | --- |
 | Run or explore the app | [docs/how-to/run-the-application.md](docs/how-to/run-the-application.md) |
 | Contribute code | [docs/how-to/local-development.md](docs/how-to/local-development.md), [CONTRIBUTING.md](CONTRIBUTING.md) |
+| Solution layout and runtime | [docs/explanation/solution-architecture.md](docs/explanation/solution-architecture.md) |
+| Project and test map | [docs/reference/projects-and-features.md](docs/reference/projects-and-features.md) |
 | Retained reconciliation workflow | [docs/explanation/reconciliation-workflow.md](docs/explanation/reconciliation-workflow.md) |
 | Full index | [docs/README.md](docs/README.md) |
 

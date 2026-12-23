@@ -28,7 +28,7 @@ Maps **implemented** assemblies and tests. Capability rows below are retained bi
 | Catalogue reconciliation | `src/CatalogCore.Application/CatalogueReconciliation/` | [ADR-0007](../../adr/adr-0007-catalogue-reconciliation-price-replacement.md) |
 | Orchestration | `src/CatalogCore.Application/Reconciliation/ReconciliationOrchestrationService.cs` | ADR-0003, ADR-0004 |
 | HTTP surface | `src/CatalogCore.Api/` | [run the application](../how-to/run-the-application.md) |
-| Operator UI | `src/CatalogCore.Web/Pages/`, `Services/*ApiClient.cs` | [Fluent UI skill](../../.cursor/skills/fluentui-blazor-usage/) |
+| Operator UI | `src/CatalogCore.Web/Pages/`, `Services/*ApiClient.cs` | Fluent UI Blazor ([solution architecture](../explanation/solution-architecture.md#ui-stack); MCP and install notes in [AGENTS.md](../../AGENTS.md)) |
 
 Manual validation uses fixtures under `tests/fixtures/` and the steps in [run the application](../how-to/run-the-application.md).
 
